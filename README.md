@@ -28,8 +28,8 @@ AstroNav Mission Control (AstroNav MC) is the official desktop application for W
 ## Features
 
 - **Automatic detection.** Finds your AstroNav Nano over USB, also when more than one is connected, and shows its identity, health, and last flight.
-- **Safe configuration.** Edit flight-estimation and launch-detection settings with validation, a local recovery copy, and read-back verification.
-- **Mission replay.** Replay flights with synchronized charts for altitude, velocity, acceleration, roll/pitch, temperature, and pressure, plus an attitude view.
+- **Safe configuration.** Edit flight-estimation, launch-detection, recovery and status LED settings with validation, a local recovery copy, and read-back verification. Show everything in metric or imperial units.
+- **Mission replay.** Replay flights with synchronized charts for altitude, velocity, acceleration, roll/pitch, temperature, and pressure, plus a 3D view of the rocket's attitude.
 - **Firmware updates.** Install new AstroNav Nano firmware from the app. It is downloaded and verified before your Nano is touched.
 - **Video overlay.** Put your telemetry on top of your launch video and export it as an MP4.
 - **Offline archive.** Import flight logs into a local library that stays available without a device, and export them as CSV.

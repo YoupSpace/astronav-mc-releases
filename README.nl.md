@@ -28,8 +28,8 @@ AstroNav Mission Control (AstroNav MC) is de officiële desktopapplicatie voor W
 ## Functies
 
 - **Automatische detectie.** Vindt je AstroNav Nano via USB, ook als er meer dan één is aangesloten, en toont identiteit, gezondheid en laatste vlucht.
-- **Veilig instellen.** Wijzig vluchtschatting en lanceerdetectie met validatie, een lokale herstelkopie en controle door terug te lezen.
-- **Missie terugkijken.** Speel vluchten af met gesynchroniseerde grafieken voor hoogte, snelheid, versnelling, rol/pitch, temperatuur en luchtdruk, plus een standweergave.
+- **Veilig instellen.** Wijzig vluchtschatting, lanceerdetectie, recovery en de status-LEDs met validatie, een lokale herstelkopie en controle door terug te lezen. Toon alles in metrische of imperiale eenheden.
+- **Missie terugkijken.** Speel vluchten af met gesynchroniseerde grafieken voor hoogte, snelheid, versnelling, rol/pitch, temperatuur en luchtdruk, plus een 3D-weergave van de stand van de raket.
 - **Firmware-updates.** Installeer nieuwe AstroNav Nano-firmware vanuit de app. De firmware wordt gedownload en gecontroleerd voordat je Nano wordt aangeraakt.
 - **Video-overlay.** Zet je telemetrie over je lanceervideo en exporteer het resultaat als MP4.
 - **Offline archief.** Importeer vluchtlogs in een lokale bibliotheek die ook zonder apparaat beschikbaar blijft, en exporteer ze als CSV.
